@@ -1,14 +1,14 @@
 # Current PWS Conditions
 
-Updated: 2026-12-26T15:14:11.127621Z
+Updated: 2026-12-26T19:38:38.856921Z
 
-- **timestamp**: 2026-12-26T15:14:11.127621Z
-- **temp_f**: 36
-- **dewpoint_f**: 27
-- **humidity**: 70
-- **pressure_in**: 30.35
-- **wind_dir**: 203
-- **wind_speed_mph**: 7
-- **wind_gust_mph**: 7
+- **timestamp**: 2026-12-26T19:38:38.856921Z
+- **temp_f**: 47
+- **dewpoint_f**: 33
+- **humidity**: 57
+- **pressure_in**: 30.28
+- **wind_dir**: 248
+- **wind_speed_mph**: 8
+- **wind_gust_mph**: 12
 - **precip_rate_in**: 0.0
 - **precip_total_in**: 0.0
